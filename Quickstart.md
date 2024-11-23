@@ -335,7 +335,7 @@ fast_session_free(session);
 
 # Contacts
 
-Should you have any questions, feel free to contact Marat Stanichenko <mstanichenko@gmail.com>
+Should you have any questions, feel free to contact Simon Devenish <simon.devenish@outlook.com>
 
 [FAST]: http://fixprotocol.org/fastspec/
 [FIX]: http://fixprotocol.org/specifications/
